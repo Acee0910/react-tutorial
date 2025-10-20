@@ -1,0 +1,60 @@
+/* Profile.css */
+
+/* Make the whole page centered */
+body {
+  background-color: #f3e8ff;
+  /* soft lavender background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Profile card container */
+.profile {
+  max-width: 350px;
+  width: 90%;
+  padding: 30px 25px;
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(128, 0, 128, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Add a soft hover animation */
+.profile:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(128, 0, 128, 0.3);
+}
+
+/* Profile image */
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #a855f7;
+  /* vivid purple */
+  margin-bottom: 20px;
+}
+
+/* Name text */
+.profile__name {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #6b21a8;
+  /* deep royal purple */
+  margin-bottom: 8px;
+}
+
+/* Bio text */
+.profile__bio {
+  font-size: 1rem;
+  color: #5b5b5b;
+  line-height: 1.5;
+  max-width: 280px;
+  margin: 0 auto;
+}
