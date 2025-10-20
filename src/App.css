@@ -1,9 +1,5 @@
-/* Profile.css */
-
-/* Make the whole page centered */
 body {
   background-color: #f3e8ff;
-  /* soft lavender background */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -12,9 +8,24 @@ body {
   font-family: "Segoe UI", Roboto, Arial, sans-serif;
 }
 
-/* Profile card container */
+/* Container for profiles */
+.profiles {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: stretch;
+  /* ensures cards stretch to same height */
+  flex-wrap: wrap;
+  /* responsive */
+}
+
+/* Individual profile card */
 .profile {
-  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  /* stack elements vertically */
+  justify-content: flex-start;
+  max-width: 320px;
   width: 90%;
   padding: 30px 25px;
   background-color: #ffffff;
@@ -24,12 +35,13 @@ body {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Add a soft hover animation */
+/* Hover effect */
 .profile:hover {
   transform: translateY(-6px);
   box-shadow: 0 8px 24px rgba(128, 0, 128, 0.3);
 }
 
+/* Profile image */
 /* Profile image */
 .profile img {
   width: 150px;
@@ -37,16 +49,18 @@ body {
   border-radius: 50%;
   object-fit: cover;
   border: 4px solid #a855f7;
-  /* vivid purple */
-  margin-bottom: 20px;
+  margin: 0 auto 20px;
+  /* centers image horizontally */
+  display: block;
+  /* ensures proper centering */
 }
 
-/* Name text */
+
+/* Name styling */
 .profile__name {
   font-size: 1.6rem;
   font-weight: 600;
   color: #6b21a8;
-  /* deep royal purple */
   margin-bottom: 8px;
 }
 
@@ -56,5 +70,17 @@ body {
   color: #5b5b5b;
   line-height: 1.5;
   max-width: 280px;
-  margin: 0 auto;
+  margin: 0 auto 15px;
+  flex-grow: 1;
+  /* makes bio take remaining space if needed */
+}
+
+/* Quotation text */
+.profile__quote {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #7e22ce;
+  border-left: 4px solid #a855f7;
+  padding-left: 10px;
+  margin-top: 10px;
 }
